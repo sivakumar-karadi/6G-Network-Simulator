@@ -10,7 +10,11 @@ An interactive Python-based network performance simulation dashboard built using
 
 
 
-!\[6G Network Simulator Dashboard](https://raw.githubusercontent.com/sivakumar-karadi/6G-Network-Simulator/main/dashboard.webp)
+<p align="center">
+
+&#x20; <img src="https://raw.githubusercontent.com/sivakumar-karadi/6G-Network-Simulator/main/dashboard.webp" alt="6G Network Simulator Dashboard" width="900">
+
+</p>
 
 
 
@@ -72,23 +76,29 @@ This project simulates network performance for 50 synthetic users using latency 
 
 
 
-| File | Description |
+```text
 
-|---|---|
+6G-Network-Simulator/
 
-| `dashboard.py` | Main interactive dashboard |
+│
 
-| `main.py` | Standalone network simulation |
+├── dashboard.py
 
-| `train\_model.py` | Trains and evaluates the Random Forest model |
+├── main.py
 
-| `optimize\_network.py` | Rule-based network optimization |
+├── train\_model.py
 
-| `network\_quality\_model.pkl` | Saved trained ML model |
+├── optimize\_network.py
 
-| `dashboard.webp` | Dashboard screenshot |
+├── network\_quality\_model.pkl
 
-| `.gitignore` | Excludes unnecessary files |
+├── dashboard.webp
+
+├── .gitignore
+
+└── README.md
+
+```
 
 
 
@@ -96,57 +106,61 @@ This project simulates network performance for 50 synthetic users using latency 
 
 
 
-1\. Clone this repository:
+\*\*1. Clone the repository\*\*
 
 
 
-&#x20;  ```bash
+```bash
 
-&#x20;  git clone https://github.com/sivakumar-karadi/6G-Network-Simulator.git
+git clone https://github.com/sivakumar-karadi/6G-Network-Simulator.git
 
-&#x20;  cd 6G-Network-Simulator
+cd 6G-Network-Simulator
 
-&#x20;  ```
-
-
-
-2\. Create a virtual environment:
+```
 
 
 
-&#x20;  ```bash
-
-&#x20;  python -m venv venv
-
-&#x20;  ```
+\*\*2. Create a virtual environment\*\*
 
 
 
-3\. Activate the environment on Windows:
+```bash
+
+python -m venv venv
+
+```
 
 
 
-&#x20;  ```bash
-
-&#x20;  venv\\Scripts\\activate
-
-&#x20;  ```
+\*\*3. Activate the virtual environment on Windows\*\*
 
 
 
-4\. Install dependencies:
+```bash
+
+venv\\Scripts\\activate
+
+```
 
 
 
-&#x20;  ```bash
+\*\*4. Install the required dependencies\*\*
 
-&#x20;  pip install streamlit numpy pandas plotly scikit-learn matplotlib joblib
 
-&#x20;  ```
+
+```bash
+
+pip install streamlit numpy pandas plotly scikit-learn matplotlib joblib
+
+```
 
 
 
 \## Run the Dashboard
+
+
+
+Start the Streamlit application:
 
 
 
@@ -158,7 +172,7 @@ streamlit run dashboard.py
 
 
 
-The dashboard will open in your browser.
+The dashboard will open in your default web browser.
 
 
 
@@ -182,7 +196,7 @@ The project uses a Random Forest Classifier trained on 1,000 synthetically gener
 
 
 
-To train the model again:
+\*\*Train the model again:\*\*
 
 
 
@@ -220,7 +234,11 @@ Optimization results are stored in Streamlit session state during the current se
 
 
 
-This is an educational network performance simulation project. It uses synthetically generated data and simulated optimization calculations. It does not measure or modify real network infrastructure or perform actual 5G/6G network optimization.
+This is an educational network performance simulation project. It uses synthetically generated data and simulated optimization calculations.
+
+
+
+It does not measure or modify real network infrastructure or perform actual 5G/6G network optimization.
 
 
 
@@ -236,11 +254,11 @@ The Machine Learning model is trained using synthetic, rule-generated labels rat
 
 
 
-\- GitHub: https://github.com/sivakumar-karadi
+\- GitHub: \[sivakumar-karadi](https://github.com/sivakumar-karadi)
 
-\- LinkedIn: https://linkedin.com/in/siva-kumar-karadi/
+\- LinkedIn: \[Siva Kumar Karadi](https://linkedin.com/in/siva-kumar-karadi/)
 
-\- Portfolio: https://sivakumar07.netlify.app/
+\- Portfolio: \[Personal Portfolio](https://sivakumar07.netlify.app/)
 
 
 

@@ -6,6 +6,14 @@ An interactive Python-based network performance simulation dashboard built using
 
 
 
+\## Dashboard Preview
+
+
+
+!\[6G Network Simulator Dashboard](dashboard.webp)
+
+
+
 \## Project Overview
 
 
@@ -60,7 +68,7 @@ This project simulates network performance for 50 synthetic users using latency 
 
 
 
-\## Project Files
+\## Project Structure
 
 
 
@@ -78,6 +86,8 @@ This project simulates network performance for 50 synthetic users using latency 
 
 | `network\_quality\_model.pkl` | Saved trained ML model |
 
+| `dashboard.webp` | Dashboard screenshot |
+
 | `.gitignore` | Excludes unnecessary files |
 
 
@@ -92,7 +102,7 @@ This project simulates network performance for 50 synthetic users using latency 
 
 &#x20;  ```bash
 
-&#x20;  git clone YOUR\_REPOSITORY\_URL
+&#x20;  git clone https://github.com/sivakumar-karadi/6G-Network-Simulator.git
 
 &#x20;  cd 6G-Network-Simulator
 
@@ -156,9 +166,87 @@ The dashboard will open in your browser.
 
 
 
-The project uses a Random Forest Classifier trained on 1,000 synthetically generated samples. Network quality labels are assigned using predefined latency and download-speed rules.
+The project uses a Random Forest Classifier trained on 1,000 synthetically generated samples.
 
 
 
-The model is evaluated using accuracy and a classification report, then saved as `network
+\- Uses latency and download speed as input features.
+
+\- Assigns network quality labels using predefined rules.
+
+\- Splits the dataset into training and testing sets.
+
+\- Evaluates the model using accuracy and a classification report.
+
+\- Saves the trained model using Joblib.
+
+
+
+To train the model again:
+
+
+
+```bash
+
+python train\_model.py
+
+```
+
+
+
+\## Network Optimization
+
+
+
+The project demonstrates rule-based network optimization using simulated calculations.
+
+
+
+\- High latency: simulated latency reduction of 20%.
+
+\- Medium latency: simulated latency reduction of 10%.
+
+\- Low download speed: simulated speed improvement of 25%.
+
+\- Moderate download speed: simulated speed improvement of 10%.
+
+
+
+Optimization results are stored in Streamlit session state during the current session.
+
+
+
+\## Important Note
+
+
+
+This is an educational network performance simulation project. It uses synthetically generated data and simulated optimization calculations. It does not measure or modify real network infrastructure or perform actual 5G/6G network optimization.
+
+
+
+The Machine Learning model is trained using synthetic, rule-generated labels rather than real-world network measurements.
+
+
+
+\## Author
+
+
+
+\*\*Siva Kumar Reddy Karadi\*\*
+
+
+
+\- GitHub: https://github.com/sivakumar-karadi
+
+\- LinkedIn: https://linkedin.com/in/siva-kumar-karadi/
+
+\- Portfolio: https://sivakumar07.netlify.app/
+
+
+
+\---
+
+
+
+If you find this project interesting, feel free to explore the repository and give it a star!
 

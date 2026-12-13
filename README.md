@@ -10,7 +10,7 @@ An interactive Python-based network performance simulation dashboard built using
 
 
 
-!\[6G Network Simulator Dashboard](dashboard.webp)
+!\[6G Network Simulator Dashboard](https://raw.githubusercontent.com/sivakumar-karadi/6G-Network-Simulator/main/dashboard.webp)
 
 
 
